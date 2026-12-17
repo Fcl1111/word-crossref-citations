@@ -34,6 +34,8 @@ pip install lxml
 ```
 
 ### 2. 安装为 Agent Skill
+方法一：与Agent对话说要下载https://github.com/Fcl1111/word-crossref-citations地址的skill
+方法二：
 将本仓库克隆或复制到对应客户端的 `skills/` 目录：
 
 - **Antigravity（全局）**：`~/.gemini/config/skills/word-crossref-citations/`
