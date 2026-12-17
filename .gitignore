@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.docx
+!examples/*.docx
+.DS_Store
+Thumbs.db

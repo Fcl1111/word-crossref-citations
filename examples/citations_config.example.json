@@ -1,0 +1,32 @@
+{
+  "heading_text": "参考文献",
+  "bookmark_prefix": "_RefCite",
+  "font_ascii": "Times New Roman",
+  "font_east_asia": "宋体",
+  "font_size_pt": 10.5,
+  "references": [
+    "Gu A, Dao T. Mamba: Linear-time sequence modeling with selective state spaces[J]. arXiv preprint arXiv:2312.00752, 2024.",
+    "Zhao Z, Bai H, Zhang J, et al. Equivariant multi-modality image fusion[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2024: 25912-25921."
+  ],
+  "citations": [
+    {
+      "location": "tbl2:r3:c0:p3",
+      "anchor": "如Mamba",
+      "refs": [1],
+      "superscript": true
+    },
+    {
+      "location": "tbl2:r3:c0:p53",
+      "anchor": "EMMA",
+      "refs": [2],
+      "superscript": true
+    },
+    {
+      "location": "tbl2:r3:c0:p54",
+      "anchor": "更多细节请参考文献[9]",
+      "replace_trailing": 3,
+      "refs": [2],
+      "superscript": false
+    }
+  ]
+}
